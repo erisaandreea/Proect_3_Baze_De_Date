@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg_art [
+<!ELEMENT svg_art (desen)>
+<!ELEMENT desen ANY>
+]>
+<svg_art>
+  <desen>
+    <svg width="140" height="140" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-label="Decorative art icon" role="img" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <style>
+          .svg-curve { stroke-linecap: round; stroke-linejoin: round; }
+        </style>
+      </defs>
+      <rect x="8" y="8" width="48" height="48" rx="4" ry="4" fill="#fef6f9" stroke="#b57291" stroke-width="2"/>
+      <path d="M16 20 C20 15, 28 25, 32 20 S44 18, 48 24" stroke="#e38fb9" stroke-width="2" fill="none" class="svg-curve"/>
+      <circle cx="24" cy="32" r="4" fill="#e9b2c7"/>
+      <circle cx="40" cy="38" r="3" fill="#f4c2c2"/>
+      <path d="M20 44 Q32 34, 44 44" stroke="#d48cab" stroke-width="1.5" fill="none" class="svg-curve"/>
+    </svg>
+  </desen>
+</svg_art>

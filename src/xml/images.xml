@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="imagini.xsl"?>
+<!DOCTYPE imagini [
+<!ELEMENT imagini (imagine)+>
+<!ELEMENT imagine (id , fisier , titlu , descriere , link)>
+<!ELEMENT id (#PCDATA)>
+<!ELEMENT fisier (#PCDATA)>
+<!ELEMENT titlu (#PCDATA)>
+<!ELEMENT descriere (#PCDATA)>
+<!ELEMENT link (#PCDATA)>
+<!ATTLIST link xmlns:xlink CDATA #IMPLIED>
+<!ATTLIST link xlink:type CDATA #IMPLIED>
+<!ATTLIST link xlink:href CDATA #IMPLIED>
+]>
+<imagini xmlns:xlink="http://www.w3.org/1999/xlink">
+  <imagine>
+    <id>4</id>
+    <fisier>69bc1b4249b43_poza13.jpg</fisier>
+    <titlu>titlu</titlu>
+    <descriere>descriere</descriere>
+    <link xlink:type="simple" xlink:href="generic1.php">generic1.php</link>
+  </imagine>
+  <imagine>
+    <id>6</id>
+    <fisier>69bc1b23a9103_poza10.jpg</fisier>
+    <titlu>fafafsdg</titlu>
+    <descriere>fadfd</descriere>
+    <link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:type="simple" xlink:href="generic1.php">generic1.php</link>
+  </imagine>
+</imagini>

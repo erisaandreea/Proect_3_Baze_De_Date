@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="formulas.xsl"?>
+<!DOCTYPE formulas [
+<!ELEMENT formulas (formula+)>
+<!ELEMENT formula (titlu, descriere, math)>
+<!ELEMENT titlu (#PCDATA)>
+<!ELEMENT descriere (#PCDATA)>
+<!ELEMENT math ANY>
+]>
+<formulas>
+
+  <formula id="raportul-de-aur">
+    <titlu>Raportul de Aur (φ - Phi)</titlu>
+    <descriere>Proporţie matematică folosită frecvent în artă, design şi natură. Reprezintă ideea de frumusețe și armonie.</descriere>
+    <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+      <mrow>
+        <mi>φ</mi>
+        <mo>=</mo>
+        <mfrac>
+          <mrow><mn>1</mn> <mo>+</mo> <msqrt><mn>5</mn></msqrt></mrow>
+          <mn>2</mn>
+        </mfrac>
+        <mo>≈</mo>
+        <mn>1.618</mn>
+      </mrow>
+    </math>
+  </formula>
+
+</formulas>

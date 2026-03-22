@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="users.xsl"?>
+<!DOCTYPE users SYSTEM "users.dtd">
+<users xmlns:xlink="http://www.w3.org/1999/xlink">
+  <user>
+    <id>1</id>
+    <nume>Admin</nume>
+    <email>admin@test.com</email>
+    <password>$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi</password>
+    <rol>admin</rol>
+    <remember_token>9bcd809fabeb2eb7bb9e2897f3a48dd5</remember_token>
+    <artwork_filename/>
+    <!-- XLink: hyperlink definit in XML -->
+    <profil xlink:type="simple" xlink:href="pagina1.php">
+        Vezi profil
+    </profil>
+  </user>
+  <user>
+    <id>2</id>
+    <nume>Cumparatu</nume>
+    <email>erisaandreea@gmail.com</email>
+    <password>$2y$12$03Ae4ez8LZtV9c8a2UfT9Ou4gnlLTeO5D2PX4K9/p9gr4Lw2LpxFi</password>
+    <rol>user</rol>
+    <remember_token>ef623c64716c28143a33accb74cc29a4</remember_token>
+    <artwork_filename>poza17.jpg</artwork_filename>
+    <profil xlink:type="simple" xlink:href="pagina1.php">Vezi profil</profil>
+  </user>
+    <user>
+      <id>3</id>
+      <nume>Manciu</nume>
+      <email>emi</email>
+      <password>$2y$12$tESbkThKXopBRiwB/wB0QuH9Cc5N0jD4h.tgYQuJKnZt/4/I31Pp.</password>
+      <rol>user</rol>
+      <remember_token>2a846a8164dfa734c2dac66dcaacf854</remember_token>
+      <artwork_filename/>
+      <profil xlink:type="simple" xlink:href="pagina1.php">Vezi profil</profil>
+    </user>
+  <user>
+    <id>4</id>
+    <nume>Erica</nume>
+    <email>Erica</email>
+    <password>$2y$12$Xc2FgZe.BjwVCsxb3FNy6OeDRuEJzPj0Sw2H0t9BeNgYsNCX0YtTa</password>
+    <rol>admin</rol>
+    <remember_token>898e70ed2933612958471e16d04c6d9f</remember_token>
+    <artwork_filename/>
+    <profil xlink:type="simple" xlink:href="pagina1.php">Vezi profil</profil>
+  </user>
+</users>

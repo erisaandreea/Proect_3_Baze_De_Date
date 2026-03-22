@@ -1,0 +1,20 @@
+<!ELEMENT users (user+)>
+<!ATTLIST users
+    xmlns:xlink CDATA #IMPLIED
+>
+
+<!ELEMENT user (id, nume, email, password, rol, remember_token, artwork_filename, profil)>
+<!ELEMENT id (#PCDATA)>
+<!ELEMENT nume (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+<!ELEMENT password (#PCDATA)>
+<!ELEMENT rol (#PCDATA)>
+<!ELEMENT remember_token (#PCDATA)>
+<!ELEMENT artwork_filename (#PCDATA)>
+<!ELEMENT profil (#PCDATA)>
+
+<!ATTLIST profil
+    xmlns:xlink CDATA #IMPLIED
+    xlink:type CDATA #IMPLIED
+    xlink:href CDATA #IMPLIED
+>

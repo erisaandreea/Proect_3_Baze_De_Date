@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="exhibitions.xsl"?>
+<!DOCTYPE exhibitions [
+  <!ELEMENT exhibitions (exhibition+)>
+  <!ELEMENT exhibition (titlu, creator, video_url)>
+  <!ELEMENT titlu (#PCDATA)>
+  <!ELEMENT creator (#PCDATA)>
+  <!ELEMENT video_url (#PCDATA)>
+  <!ATTLIST video_url xmlns:xlink CDATA #REQUIRED>
+  <!ATTLIST video_url xlink:type CDATA #REQUIRED>
+  <!ATTLIST video_url xlink:href CDATA #REQUIRED>
+]>
+<exhibitions xmlns:xlink="http://www.w3.org/1999/xlink">
+
+  <exhibition>
+    <titlu>Expoziție Ștefan Șerban</titlu>
+    <creator>Ștefan Șerban</creator>
+    <video_url xlink:type="simple" xlink:href="https://www.youtube.com/watch?v=8eGQqaHZf2Q">Vezi video</video_url>
+  </exhibition>
+
+  <exhibition>
+    <titlu>Expoziție de debut Andrei Minovici</titlu>
+    <creator>Andrei Minovici</creator>
+    <video_url xlink:type="simple" xlink:href="https://www.youtube.com/watch?v=IWdGHaJNcYI">Vezi video</video_url>
+  </exhibition>
+
+  <exhibition>
+    <titlu>Expoziție Mircia Dumitrescu</titlu>
+    <creator>Mircia Dumitrescu</creator>
+    <video_url xlink:type="simple" xlink:href="https://www.youtube.com/watch?v=vqOPara5XAQ">Vezi video</video_url>
+  </exhibition>
+
+  <exhibition>
+    <titlu>Expoziție Lucia Pușcașu</titlu>
+    <creator>Lucia Pușcașu</creator>
+    <video_url xlink:type="simple" xlink:href="https://www.youtube.com/watch?v=TcOwla2Cgqk">Vezi video</video_url>
+  </exhibition>
+
+</exhibitions>

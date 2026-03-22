@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="imagini.xsl"?>
+<imagini xmlns:xlink="http://www.w3.org/1999/xlink">
+  <imagine>
+    <id>1</id>
+    <fisier>69bbe0a9ea095_poza17.jpg</fisier>
+    <titlu>ladmlakmd</titlu>
+    <descriere>dalkmcflksmd</descriere>
+    <link xlink:type="simple" xlink:href="generic2.php">generic2.php</link>
+  </imagine>
+<imagine><id>2</id><fisier>69bbe00e6fb8d_poza15.jpg</fisier><titlu>asd</titlu><descriere>da;ev,lsd</descriere><link xlink:type="simple" xlink:href="generic1.php">generic1.php</link></imagine><imagine><id>3</id><fisier>69bbe0c18fd2b_poza9.jpg</fisier><titlu>;als,;ls,cd;lsd,</titlu><descriere>sdvm df, v,d f, x</descriere><link xlink:type="simple" xlink:href="generic1.php">generic1.php</link></imagine><imagine><id>4</id><fisier>69bbe1cc76fe9_poza8.jpg</fisier><titlu>msdcsmd</titlu><descriere>descriere</descriere><link xlink:type="simple" xlink:href="generic1.php">generic1.php</link></imagine></imagini>
